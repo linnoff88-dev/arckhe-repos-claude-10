@@ -1,4 +1,4 @@
-﻿# 10 ferramentas grÃ¡tis que viram uma agÃªncia com o Claude
+ï»¿# 10 ferramentas grêÂ¡tis que viram uma agêÂªncia com o Claude
 
 <div align="center">
   <img src="capa/logo.svg" alt="Arckhé AI" height="48" />
@@ -6,13 +6,13 @@
 </div>
 
 
-VÃ­deo explicativo com avatar e voz do Nei (Explicavideos v2), 16:9. Dez repositÃ³rios gratuitos do GitHub que fazem o Claude editar vÃ­deo, puxar dados, criar site com rolagem de cinema, escrever sem cara de robÃ´, planejar, fazer app com login e pagamento, testar e cuidar do SEO. Cada um demonstrado na tela, com o problema que resolve e o serviÃ§o que dÃ¡ para vender a uma empresa.
+VêÂ­deo explicativo com avatar e voz do Nei (Explicavideos v2), 16:9. Dez repositêÂ³rios gratuitos do GitHub que fazem o Claude editar vêÂ­deo, puxar dados, criar site com rolagem de cinema, escrever sem cara de robêÂ´, planejar, fazer app com login e pagamento, testar e cuidar do SEO. Cada um demonstrado na tela, com o problema que resolve e o serviêÂ§o que dêÂ¡ para vender a uma empresa.
 
 - Assistir: https://inematds.github.io/repos-claude-10/videos/
-- YouTube: https://www.youtube.com/watch?v=h1FjfEazOto Â· versÃ£o curta: https://www.youtube.com/shorts/s1LRge2Kz6o
-- Todos os vÃ­deos: https://inema.club/videos
+- YouTube: https://www.youtube.com/watch?v=h1FjfEazOto êÂ· versêÂ£o curta: https://www.youtube.com/shorts/s1LRge2Kz6o
+- Todos os vêÂ­deos: https://inema.club/videos
 
-## Os repositÃ³rios
+## Os repositêÂ³rios
 
 - [HyperFrames](https://github.com/heygen-com/hyperframes)
 - [Google Workspace CLI](https://github.com/googleworkspace/cli)
@@ -27,7 +27,7 @@ VÃ­deo explicativo com avatar e voz do Nei (Explicavideos v2), 16:9. Dez repos
 - [Claude Security](https://github.com/anthropics/claude-code-security-review)
 - [inemaSEO](https://inematds.github.io/inemaseo-metodo/guia/)
 
-ConteÃºdo aberto e gratuito do [INEMA.CLUB](https://inema.club).
+ConteêÂºdo aberto e gratuito do [INEMA.CLUB](https://inema.club).
 
 ---
 
