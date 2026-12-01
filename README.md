@@ -1,8 +1,8 @@
 ï»¿# 10 ferramentas grêÂ¡tis que viram uma agêÂªncia com o Claude
 
 <div align="center">
-  <img src="capa/logo.svg" alt="Arckhé AI" height="48" />
-  <p><strong>Arckhé AI</strong></p>
+  <img src="capa/logo.svg" alt="ARCKHÉ AI" height="48" />
+  <p><strong>ARCKHÉ AI</strong></p>
 </div>
 
 
@@ -32,6 +32,6 @@ ConteêÂºdo aberto e gratuito do [ARCKHÉ AI](https://ARCKHÉ AI).
 ---
 
 <div align="center">
-  <img src="capa/logo.svg" alt="Arckhé AI" height="32" />
-  <p><strong>Arckhé AI</strong></p>
+  <img src="capa/logo.svg" alt="ARCKHÉ AI" height="32" />
+  <p><strong>ARCKHÉ AI</strong></p>
 </div>
