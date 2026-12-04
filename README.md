@@ -13,7 +13,7 @@ Vídeo explicativo com avatar e voz do Nei (Explicavideos v2), 16:9. Dez reposit
 - [HyperFrames](https://github.com/heygen-com/hyperframes)
 - [Google Workspace CLI](https://github.com/googleworkspace/cli)
 - [Apify MCP](https://github.com/apify/apify-mcp-server)
-- [Site em Movimento (ARCKHÉ AI)](https://linnoff88-dev.github.io/arckhe-repos-claude-10/guia/)
+- [Site em Movimento (ARCKHÉ AI)](https://linnoff88-dev.github.io/arckhe-repos-claude-10/)
 - [Humanizer](https://github.com/blader/humanizer)
 - [Agent Skills](https://github.com/addyosmani/agent-skills)
 - [Skills da Expo](https://github.com/expo/skills)
@@ -21,6 +21,6 @@ Vídeo explicativo com avatar e voz do Nei (Explicavideos v2), 16:9. Dez reposit
 - [Stripe](https://github.com/stripe/ai)
 - [Playwright CLI](https://github.com/microsoft/playwright-cli)
 - [Claude Security](https://github.com/anthropics/claude-code-security-review)
-- [arckheSEO](https://linnoff88-dev.github.io/arckhe-repos-claude-10/guia/)
+- [arckheSEO](https://linnoff88-dev.github.io/arckhe-repos-claude-10/)
 
 Conteúdo aberto e gratuito do [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-repos-claude-10).
