@@ -6,7 +6,7 @@ Vídeo explicativo com avatar e voz do Nei (Explicavideos v2), 16:9. Dez reposit
 
 - Assistir: https://linnoff88-dev.github.io/arckhe-repos-claude-10/videos/
 - YouTube: https://www.youtube.com/watch?v=h1FjfEazOto · versão curta: https://www.youtube.com/shorts/s1LRge2Kz6o
-- Todos os vídeos: https://linnoff88-dev.github.io/arckhe-repos-claude-10/videos
+- Todos os vídeos: https://linnoff88-dev.github.io/arckhe-repos-claude-10/videos/
 
 ## Os repositórios
 
@@ -23,4 +23,4 @@ Vídeo explicativo com avatar e voz do Nei (Explicavideos v2), 16:9. Dez reposit
 - [Claude Security](https://github.com/anthropics/claude-code-security-review)
 - [arckheSEO](https://linnoff88-dev.github.io/arckhe-repos-claude-10/)
 
-Conteúdo aberto e gratuito do [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-repos-claude-10).
+Conteúdo aberto e gratuito do [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-repos-claude-10/).
